@@ -1,0 +1,11 @@
+[project]
+name = "systemdevelopment5th"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "mutmut>=3.10.0",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+]
