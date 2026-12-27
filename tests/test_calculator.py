@@ -5,9 +5,11 @@ Test suite for the Calculator class.
 import pytest
 from calculator.calculator import Calculator, InvalidInputException
 
+
 @pytest.fixture
 def calc():
     return Calculator()
+
 
 class TestAddition:
     """Tests for the add method."""
@@ -160,4 +162,3 @@ class TestDivision:
 
         with pytest.raises(ValueError, match=r"^Cannot divide by zero$"):
             calc.divide(a, b)
-
